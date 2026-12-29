@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ja" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RedCats Lab</title>
+<link rel="icon" href="./assets/cat.svg">
+<link rel="stylesheet" href="./style.css">
+<script defer src="./app.js"></script>
+</head>
+<body>
+<header><div class="wrap row">
+  <strong><img src="./assets/cat.svg" alt="" width="36" height="36">RedCats Lab</strong>
+  <small><i></i>SYSTEM ONLINE</small>
+</div></header>
+<main class="wrap">
+  <section class="hero">
+    <svg id="wave" aria-hidden="true" viewBox="0 0 800 365" preserveAspectRatio="none"></svg>
+    <small>WEB TECHNOLOGY LAB</small>
+    <h1>RedCats <span>Lab</span></h1>
+    <p>Web技術の実験・検証を行う研究開発拠点</p>
+  </section>
+  <h2>実験一覧 <small>EXPERIMENTS</small></h2>
+  <div class="cards">
+    <article>
+      <div class="row"><svg viewBox="0 0 24 24"><path d="M12 2Q13 11 22 12Q13 13 12 22Q11 13 2 12Q11 11 12 2ZM20 2v5m-2.5-2.5h5M4 17v5m-2.5-2.5h5"/></svg><small>EXP — 01</small></div>
+      <h3>おみくじ実験</h3>
+      <div class="display" aria-live="polite"><output id="luck">?</output><p id="message">今日の運勢を占ってみましょう</p></div>
+      <button id="draw">おみくじを引く</button>
+    </article>
+    <article>
+      <div class="row"><svg viewBox="0 0 24 24"><path d="M4 8h17M3 16h17M10 3 7 21M17 3l-3 18"/></svg><small>EXP — 02</small></div>
+      <h3>カウンター実験</h3>
+      <div class="display count"><button id="minus" aria-label="1減らす">−</button><output id="number">0</output><button id="plus" aria-label="1増やす">＋</button></div>
+      <button id="reset">↺　リセット</button>
+    </article>
+    <article>
+      <div class="row"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path fill="currentColor" d="M12 3a9 9 0 0 0 0 18Z"/></svg><small>EXP — 03</small></div>
+      <h3>テーマ切り替え実験</h3>
+      <div class="display"><svg viewBox="0 0 24 24"><path class="dark" d="M20.8 14A9 9 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z"/><g class="light"><circle cx="12" cy="12" r="5"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></g></svg><p id="mode"></p></div>
+      <div class="switch"><button id="dark">ダーク</button><button id="light">ライト</button></div>
+    </article>
+  </div>
+</main>
+<footer><div class="wrap row"><strong><img src="./assets/cat.svg" width="22" height="22" alt="">RedCats Lab</strong><small>Version 0.1.0</small></div></footer>
+</body></html>
